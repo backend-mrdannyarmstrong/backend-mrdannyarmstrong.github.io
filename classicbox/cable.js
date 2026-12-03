@@ -63,14 +63,14 @@ function getschedule() {
         ],
 
         [
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program"
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8",
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8",
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8",
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8",
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8",
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8",
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8",
+            "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8", "Local on the 8"
         ],
 
         [
