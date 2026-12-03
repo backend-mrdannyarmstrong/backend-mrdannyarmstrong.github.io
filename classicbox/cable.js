@@ -1,4 +1,4 @@
-function getchannels() {
+﻿function getchannels() {
     let channels = [
     "index4.html",
     "index4.html",
@@ -8,8 +8,8 @@ function getchannels() {
     "index2.html#https://pluto.tv/us/watch/live-tv/category/movies-us/#18450",
     "index3.html#https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8",
     "index3.html#https://retroblast.tv/hls/stream.m3u8",
-    "index3.html#https://asp7.toonamiaftermath.com/livehttporigin/est/Ibd7c5-xHCbpk-playlist.m3u8",
     "index2.html#https://pluto.tv/us/watch/live-tv/#31215",
+    "index3.html#https://pbs.lls.cdn.pbs.org/wst/index.m3u8",
     "index.html"
 ];
 
@@ -26,9 +26,110 @@ function getchinfo() {
         ["00SREPLAY", "Movie"],
         ["COMEDY", "TV Show"],
         ["TOON", "Cartoons"],
-        ["TOONAMI", "Cartoons or Anime"],
         ["VEVO2k", "Music Video"],
+        ["TOONAMI", "Cartoons or Anime"],
         ["CHN", "No Information available"],
     ];
     return chinfodb;
+}
+
+function getschedule() {
+    const schedule = [
+
+        Array(48).fill("No Information available"),
+
+        Array(48).fill("No Information available"),
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        [
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program",
+            "program", "program", "program", "program", "program", "program"
+        ],
+
+        Array(48).fill("No Information available")
+    ];
+
+    return schedule;
 }
