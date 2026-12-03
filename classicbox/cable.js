@@ -41,91 +41,91 @@ function getschedule() {
         Array(48).fill("No Information available"),
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         [
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program",
-            "program", "program", "program", "program", "program", "program"
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program",
+            "Program", "Program", "Program", "Program", "Program", "Program"
         ],
 
         Array(48).fill("No Information available")
