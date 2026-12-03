@@ -52,14 +52,14 @@ function getschedule() {
         ],
 
         [
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program"
+            "Cuomo", "Cuomo", "On Balance With Leland Vittert", "On Balance With Leland Vittert", "Katie Pavlich Tonight", "Katie Pavlich Tonight",
+            "Cuomo", "Cuomo", "On Balance With Leland Vittert", "On Balance With Leland Vittert", "Katie Pavlich Tonight", "Katie Pavlich Tonight",
+            "Morning in America With Markie Martin", "Morning in America With Markie Martin", "Morning in America With Markie Martin", "Morning in America With Markie Martin", "Morning in America With Markie Martin", "Morning in America With Markie Martin",
+            "NewsNation Live With Marni Hughes", "NewsNation Live With Marni Hughes", "NewsNation Live With Marni Hughes", "NewsNation Live With Marni Hughes", "NewsNation Live With Marni Hughes", "NewsNation Live With Marni Hughes",
+            "NewsNation Live With Nichole Berlie", "NewsNation Live With Nichole Berlie", "NewsNation Live With Nichole Berlie", "NewsNation Live With Nichole Berlie", "NewsNation Live With Nichole Berlie", "NewsNation Live With Nichole Berlie",
+            "NewsNation Live With Connell McShane", "NewsNation Live With Connell McShane", "NewsNation Live With Connell McShane", "NewsNation Live With Connell McShane", "NewsNation Live With Connell McShane", "NewsNation Live With Connell McShane",
+            "The Hill with Blake Burman", "The Hill with Blake Burman", "Elizabeth Vargas Reports", "Elizabeth Vargas Reports", "Cuomo", "Cuomo",
+            "On Balance With Leland Vittert", "On Balance With Leland Vittert", "Katie Pavlich Tonight", "Katie Pavlich Tonight", "Jesse Weber Live", "Jesse Weber Live"
         ],
 
         [
