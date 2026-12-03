@@ -107,7 +107,7 @@ function getschedule() {
             "Naruto/Shippuden", "Fosters", "KND", "Billy and Mandy", "Hi Hi Puffy Ami Yumi", "Ed Edd n Eddy",
             "Yu-Gi-Oh! DM", "Teen Titans", "DBZ (Run B)", "Naruto", "Adult Halloween Specials", "Family Guy",
             "Robot Chicken"
-        ]
+        ],
 
         [
             "Program", "Program", "Program", "Program", "Program", "Program",
