@@ -74,14 +74,25 @@ function getschedule() {
         ],
 
         [
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program"
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie",
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie",
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie",
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie",
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie",
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie",
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie",
+            "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie", "2000s Movie"
+        ],
+
+        [
+            "Mike Judge's Beavis and Butt-Head", "South Park", "South Park", "South Park", "South Park", "South Park",
+            "South Park", "South Park", "South Park", "South Park", "South Park", "South Park",
+            "South Park", "South Park", "South Park", "South Park", "South Park", "South Park",
+            "South Park", "South Park", "South Park", "South Park", "South Park", "South Park",
+            "South Park", "South Park", "South Park", "Mike Judge's Beavis and Butt-Head", "Seinfeld", "Seinfeld",
+            "Seinfeld", "Seinfeld", "Seinfeld", "Seinfeld", "The Office", "The Office",
+            "The Office", "The Office", "The Office", "The Office", "The Office", "The Office",
+            "The Office", "The Office", "The Office", "The Office", "The Daily Show", "Family Guy"
         ],
 
         [
@@ -107,25 +118,14 @@ function getschedule() {
         ],
 
         [
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program"
-        ],
-
-        [
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program"
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
+            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos"
         ],
 
         Array(48).fill("No Information available")
