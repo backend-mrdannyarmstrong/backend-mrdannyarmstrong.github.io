@@ -8,8 +8,8 @@
     "index2.html#https://pluto.tv/us/watch/live-tv/category/movies-us/#18450",
     "index3.html#https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8",
     "index3.html#https://retroblast.tv/hls/stream.m3u8",
-    "index2.html#https://pluto.tv/us/watch/live-tv/#31215",
     "index3.html#https://pbs.lls.cdn.pbs.org/wst/index.m3u8",
+    "index2.html#https://pluto.tv/us/watch/live-tv/#31215",
     "index.html"
 ];
 
@@ -26,8 +26,8 @@ function getchinfo() {
         ["00SREPLAY", "Movie"],
         ["COMEDY", "TV Show"],
         ["TOON", "Cartoons"],
-        ["VEVO2k", "Music Video"],
         ["TOONAMI", "Cartoons or Anime"],
+        ["VEVO2k", "Music Video"],
         ["CHN", "No Information available"],
     ];
     return chinfodb;
