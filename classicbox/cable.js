@@ -96,15 +96,18 @@ function getschedule() {
         ],
 
         [
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program",
-            "Program", "Program", "Program", "Program", "Program", "Program"
-        ],
+            "ATHF", "Tom Goes to the Mayor", "Hellsing", "Bleach TYBW", "Black Lagoon", "Cowboy Bebop",
+            "Adult Halloween Specials", "Family Guy", "On Cinema", "Robot Chicken", "Aqua Teen", "King of the Hill",
+            "Bleach TYBW", "JoJo's Bizarre Adventure", "Inuyasha", "Lupin the Third Part II", "Case Closed", "Animaniacs",
+            "Power Rangers", "Batman TAS", "X-Men TAS", "Totally Spies", "Code Lyoko", "TMNT (2003)",
+            "Teen Titans", "Pokemon Advanced", "Yu-Gi-Oh! GX", "Tom and Jerry", "Duck Dodgers", "Robot Boy",
+            "Johnny Bravo", "Billy and Mandy", "Ed Edd n Eddy", "Camp Lazlo", "PPG", "Fosters",
+            "Dexters Lab", "Scooby-Doo", "Courage", "Pokémon Advanced", "Yu-Gi-Oh! DM", "Sailor Moon",
+            "YuYu", "Gundam Wing", "Justice League", "Zatch Bell", "DBZ (Run A)", "One Piece",
+            "Naruto/Shippuden", "Fosters", "KND", "Billy and Mandy", "Hi Hi Puffy Ami Yumi", "Ed Edd n Eddy",
+            "Yu-Gi-Oh! DM", "Teen Titans", "DBZ (Run B)", "Naruto", "Adult Halloween Specials", "Family Guy",
+            "Robot Chicken"
+        ]
 
         [
             "Program", "Program", "Program", "Program", "Program", "Program",
