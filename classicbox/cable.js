@@ -53,15 +53,15 @@ function getschedule() {
 
         Array(48).fill("No Information available"),
 
-       [
+        [
             "Weather Blast", "Weather Blast", "Weather Blast", "Weather Blast", "Weather Blast", "Weather Blast",
             "Weather Blast", "Weather Blast", "Weather Blast", "22News at 4:30AM", "22News at 5:00AM", "22News at 5:30AM",
-            "22News at 6:00AM", "22News at 6:00AM", "TODAY", "TODAY", "TODAY", "TODAY",
-            "TODAY 3rd Hour", "TODAY 3rd Hour", "TODAY with Jenna & Friends", "TODAY with Jenna & Friends", "Mass Appeal", "22News InFocus",
-            "22News at 12:00PM", "22News at 12:00PM", "NBC News Daily", "NBC News Daily", "The Kelly Clarkson Show", "The Kelly Clarkson Show",
-            "Off The Desk", "Simply Cinema", "22News at 4:00PM", "22News at 4:30PM", "22News at 5:00PM", "22News at 5:30PM",
-            "22News at 6:00PM", "NBC Nightly News", "Wheel of Fortune", "Jeopardy!", "NBC Primetime", "NBC Primetime",
-            "NBC Primetime", "NBC Primetime", "NBC Primetime", "NBC Primetime", "22News at 11:00PM", "The Tonight Show"
+            "22News at 6:00AM", "22News at 6:00AM", "22News at 6:00AM", "22News at 6:00AM", "22News at 6:00AM", "22News at 6:00AM",
+            "Sports Corner - Patriots leaderboard", "Echoes of Us with Darren James, co-owner of Sip'd", "Across America | December 4, 2026", "Off The Desk 12/4/26", "Mass Appeal", "22News InFocus",
+            "22News at 12:00PM", "22News at 12:00PM", "22News at 12:00PM", "22News at 12:00PM", "NewsNation Now", "NewsNation Now",
+            "Off The Desk 12/4/26", "Simply Cinema: Double feature review", "InFocus featuring geologist Richard Little", "InFocus featuring geologist Richard Little", "22News at 5:00PM", "22News at 5:00PM",
+            "22News at 5:00PM", "22News at 5:00PM", "22News at 5:00PM", "22News at 5:00PM", "CUOMO", "CUOMO",
+            "InFocus featuring geologist Richard Little", "InFocus featuring geologist Richard Little", "22News at 10:00PM", "22News at 10:00PM", "22News at 11:00PM", "22News at 11:00PM"
         ],
 
         [
