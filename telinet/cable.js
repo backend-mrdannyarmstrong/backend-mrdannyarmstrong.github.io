@@ -48,6 +48,56 @@ function getchannels() {
     return channels;
 }
 
+function getwebchannels() {
+    let channels = [
+        "index4.html",
+        "index4.html",
+        "https://www.wwlp.com/watch-live/",
+        "https://www.newsnationnow.com/news-nation-live/",
+        "https://i1.weatherstar.dev/",
+        "https://pluto.tv/us/watch/live-tv/category/movies-us/#18450",
+        "index2.html#cn&as",
+        "https://tvnow247.top/watch/comedy-central/",
+        "index2.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8",
+        "https://pluto.tv/us/watch/live-tv/#31215",
+        "index2.html#https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
+        "index2.html#https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
+        "index2.html#https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8",
+        "https://sic.pt/direto",
+        "index2.html#tvi",
+        "index2.html#tvific",
+        "index2.html#tvirel",
+        "index2.html#tvivp",
+        "index.html"
+    ];
+    const now = new Date();
+    const hours = (now.getUTCHours() - 5 + 24) % 24;
+    let as = "index2.html#https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8";
+    let cn = "index2.html#https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8";
+    if (hours >= 17) {
+        channels[6] = as;
+    }
+    if (hours < 6) {
+        channels[6] = as;
+    }
+    if (hours >= 6 && hours < 17) {
+        channels[6] = cn;
+    }
+    tviurl = tviget(1);
+    tviurl = "index2.html#" + tviurl;
+    channels[14] = tviurl;
+    tvificurl = tviget(2);
+    tvificurl = "index2.html#" + tvificurl;
+    channels[15] = tvificurl;
+    tvirelurl = tviget(3);
+    tvirelurl = "index2.html#" + tvirelurl;
+    channels[16] = tvirelurl;
+    tvivmsurl = tviget(4);
+    tvivmsurl = "index2.html#" + tvivmsurl;
+    channels[17] = tvivmsurl;
+    return channels;
+}
+
 function getchinfo() {
     let chinfodb = [
         ["CHN", "No Information available"],
