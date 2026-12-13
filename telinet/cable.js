@@ -10,14 +10,6 @@ function getchannels() {
         "index2.html#https://tvnow247.top/watch/comedy-central/",
         "index3.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8",
         "index2.html#https://pluto.tv/us/watch/live-tv/#31215",
-        "index3.html#https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
-        "index3.html#https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
-        "index3.html#https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8",
-        "index2.html#https://sic.pt/direto",
-        "index3.html#tvi",
-        "index3.html#tvific",
-        "index3.html#tvirel",
-        "index3.html#tvivp",
         "index.html"
     ];
     const now = new Date();
@@ -33,18 +25,6 @@ function getchannels() {
     if (hours >= 6 && hours < 17) {
         channels[6] = cn;
     }
-    tviurl = tviget(1);
-    tviurl = "index3.html#" + tviurl;
-    channels[14] = tviurl;
-    tvificurl = tviget(2);
-    tvificurl = "index3.html#" + tvificurl;
-    channels[15] = tvificurl;
-    tvirelurl = tviget(3);
-    tvirelurl = "index3.html#" + tvirelurl;
-    channels[16] = tvirelurl;
-    tvivmsurl = tviget(4);
-    tvivmsurl = "index3.html#" + tvivmsurl;
-    channels[17] = tvivmsurl;
     return channels;
 }
 
@@ -60,14 +40,6 @@ function getwebchannels() {
         "https://tvnow247.top/watch/comedy-central/",
         "index2.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8",
         "https://pluto.tv/us/watch/live-tv/#31215",
-        "index2.html#https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
-        "index2.html#https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
-        "index2.html#https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8",
-        "https://sic.pt/direto",
-        "index2.html#tvi",
-        "index2.html#tvific",
-        "index2.html#tvirel",
-        "index2.html#tvivp",
         "index.html"
     ];
     const now = new Date();
@@ -83,18 +55,6 @@ function getwebchannels() {
     if (hours >= 6 && hours < 17) {
         channels[6] = cn;
     }
-    tviurl = tviget(1);
-    tviurl = "index2.html#" + tviurl;
-    channels[14] = tviurl;
-    tvificurl = tviget(2);
-    tvificurl = "index2.html#" + tvificurl;
-    channels[15] = tvificurl;
-    tvirelurl = tviget(3);
-    tvirelurl = "index2.html#" + tvirelurl;
-    channels[16] = tvirelurl;
-    tvivmsurl = tviget(4);
-    tvivmsurl = "index2.html#" + tvivmsurl;
-    channels[17] = tvivmsurl;
     return channels;
 }
 
@@ -110,14 +70,6 @@ function getchinfo() {
         ["COMEDY", "TV Show"],
         ["AWE", "Travel content"],
         ["VEVO2k", "Music Video"],
-        ["RTP 1", "Conteúdo geral"],
-        ["RTP 2", "Conteúdo variado"],
-        ["RTP Notícias", "Notícias 24 horas por dia, 7 dias por semana."],
-        ["SIC", "Telenovelas"],
-        ["TVI", "Telenovelas e programas de reality show"],
-        ["TVI Ficção", "Telenovelas"],
-        ["TVI Reality", "programas de reality show"],
-        ["V+", "Telenovelas e programas de reality show"],
         ["CHN", "No Information available"]
     ];
 
@@ -197,94 +149,6 @@ function getschedule() {
             "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos"
         ],
 
-        [
-            "Programação da Madrugada", "Programação da Madrugada", "Repetição Ficção Nacional", "Repetição Ficção Nacional", "Documentário RTP", "Documentário RTP",
-            "Notícias / Repetição", "Notícias / Repetição", "Euronews", "Euronews", "Televendas / Repetição", "Televendas / Repetição",
-            "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal",
-            "Bom Dia Portugal", "Bom Dia Portugal", "Praça da Alegria", "Praça da Alegria", "Praça da Alegria", "Praça da Alegria",
-            "Praça da Alegria", "Praça da Alegria", "Jornal da Tarde", "Jornal da Tarde", "Jornal da Tarde", "Telenovela / Ficção",
-            "Telenovela / Ficção", "A Nossa Tarde", "A Nossa Tarde", "A Nossa Tarde", "A Nossa Tarde", "Portugal em Direto",
-            "Portugal em Direto", "Portugal em Direto", "O Preço Certo", "O Preço Certo", "Telejornal", "Telejornal",
-            "Prime Time / Concurso", "Prime Time / Concurso", "Série / Ficção Nacional", "Série / Ficção Nacional", "Debate / Informação", "Debate / Informação"
-        ],
-
-        [
-            "The Daily Show", "Série Internacional", "Série Internacional", "Documentário", "Documentário", "Música / Palcos",
-            "Música / Palcos", "Repetição Cultural", "Repetição Cultural", "Euronews", "Euronews", "Euronews",
-            "Euronews", "Euronews", "Zig Zag", "Zig Zag", "Zig Zag", "Zig Zag",
-            "Zig Zag", "Zig Zag", "Sociedade Civil", "Sociedade Civil", "Magazine Cultural", "Documentário",
-            "Documentário", "Visita Guiada / Cultura", "Série / Ficção", "Série / Ficção", "Zig Zag", "Zig Zag",
-            "Zig Zag", "Zig Zag", "Zig Zag", "Zig Zag", "Zig Zag", "Zig Zag",
-            "Zig Zag", "Zig Zag", "Zig Zag", "Zig Zag", "Documentário", "Documentário",
-            "Folha de Sala", "Jornal 2", "Série Europeia", "Série Europeia", "Cinema / Cultura", "Cinema / Cultura"
-        ],
-
-        [
-            "24 Horas", "24 Horas", "Jornal da Meia-Noite", "Jornal da Meia-Noite", "Notícias / Repetição", "Notícias / Repetição",
-            "Notícias / Repetição", "Notícias / Repetição", "Notícias / Repetição", "Notícias / Repetição", "Euronews", "Euronews",
-            "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal", "Bom Dia Portugal",
-            "Bom Dia Portugal", "Bom Dia Portugal", "Notícias 10H", "Notícias 10H", "Notícias 11H", "Notícias 11H",
-            "Notícias 12H", "Notícias 12H", "Jornal da Tarde", "Jornal da Tarde", "Notícias 14H", "Notícias 14H",
-            "Notícias 15H", "Notícias 15H", "Notícias 16H", "Notícias 16H", "Notícias 17H", "Notícias 17H",
-            "360º", "360º", "360º", "360º", "Telejornal", "Telejornal",
-            "Grande Entrevista / Debate", "Grande Entrevista / Debate", "Jornal 2", "Debate / Análise", "24 Horas", "24 Horas"
-        ],
-
-        [
-            "Telenovela Internacional", "Telenovela Internacional", "Passadeira Vermelha", "Passadeira Vermelha", "Passadeira Vermelha", "Cinema / Repetição",
-            "Cinema / Repetição", "Televendas", "Televendas", "Televendas", "Televendas", "Televendas",
-            "Edição da Manhã", "Edição da Manhã", "Edição da Manhã", "Edição da Manhã", "Alô Portugal", "Alô Portugal",
-            "Alô Portugal", "Alô Portugal", "Casa Feliz", "Casa Feliz", "Casa Feliz", "Casa Feliz",
-            "Casa Feliz", "Casa Feliz", "Primeiro Jornal", "Primeiro Jornal", "Primeiro Jornal", "Linha Aberta",
-            "Linha Aberta", "Júlia", "Júlia", "Júlia", "Júlia", "Telenovela da Tarde",
-            "Telenovela da Tarde", "Entretenimento / Diário", "Entretenimento / Diário", "Entretenimento / Diário", "Jornal da Noite", "Jornal da Noite",
-            "Jornal da Noite", "Telenovela Prime Time", "Telenovela Prime Time", "Telenovela Noite", "Telenovela Noite", "Telenovela Extra"
-        ],
-
-        [
-            "Reality Show - Extra", "Reality Show - Extra", "Reality Show - Ligação à Casa", "Reality Show - Ligação à Casa", "Telenovela Repetição", "Telenovela Repetição",
-            "TV Shop", "TV Shop", "TV Shop", "TV Shop", "TV Shop", "TV Shop",
-            "Diário da Manhã", "Diário da Manhã", "Diário da Manhã", "Diário da Manhã", "Diário da Manhã", "Diário da Manhã",
-            "Diário da Manhã", "Diário da Manhã", "Dois às 10", "Dois às 10", "Dois às 10", "Dois às 10",
-            "Dois às 10", "Dois às 10", "TVI Jornal", "TVI Jornal", "TVI Jornal", "A Sentença",
-            "A Sentença", "Goucha", "Goucha", "Goucha", "Goucha", "Reality Show - Última Hora",
-            "Reality Show - Última Hora", "Reality Show - Diário", "Reality Show - Diário", "Concurso / Entretenimento", "Jornal Nacional", "Jornal Nacional",
-            "Jornal Nacional", "Telenovela Prime Time", "Telenovela Prime Time", "Telenovela Noite", "Telenovela Noite", "Reality Show - Extra"
-        ],
-
-        [
-            "Telenovela Clássica", "Telenovela Clássica", "Série Juvenil", "Série Juvenil", "Telenovela Repetição", "Telenovela Repetição",
-            "Sitcom Nacional", "Sitcom Nacional", "Série Policial", "Série Policial", "Magazine Ficção", "Magazine Ficção",
-            "Telenovela Manhã", "Telenovela Manhã", "Telenovela Manhã", "Telenovela Manhã", "Série Juvenil", "Série Juvenil",
-            "Série Juvenil", "Série Juvenil", "Sitcom Nacional", "Sitcom Nacional", "Telenovela Clássica", "Telenovela Clássica",
-            "Telenovela Clássica", "Telenovela Clássica", "Série Policial", "Série Policial", "Série Policial", "Série Policial",
-            "Telenovela Tarde", "Telenovela Tarde", "Telenovela Tarde", "Telenovela Tarde", "Série Juvenil", "Série Juvenil",
-            "Série Juvenil", "Série Juvenil", "Sitcom Nacional", "Sitcom Nacional", "Telenovela Prime Time", "Telenovela Prime Time",
-            "Telenovela Prime Time", "Telenovela Prime Time", "Série Policial", "Série Policial", "Telenovela Noite", "Telenovela Noite"
-        ],
-
-        [
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa",
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa",
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa",
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa",
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa",
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa",
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa",
-            "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa", "Em Direto da Casa"
-        ],
-
-        [
-            "Cinema / Ficção", "Cinema / Ficção", "Telenovela", "Telenovela", "Sitcom / Comédia", "Sitcom / Comédia",
-            "TV Shop", "TV Shop", "Série Policial", "Série Policial", "Série Policial", "Série Policial",
-            "Série Policial", "Série Policial", "V+ Notícias", "V+ Notícias", "Bom Dia Alegria", "Bom Dia Alegria",
-            "Bom Dia Alegria", "Bom Dia Alegria", "Bom Dia Alegria", "Bom Dia Alegria", "Telenovela", "Telenovela",
-            "Série Juvenil", "Série Juvenil", "Série Juvenil", "Série Juvenil", "V+ Fama", "V+ Fama",
-            "V+ Fama", "V+ Fama", "Telenovela", "Telenovela", "Série Policial", "Série Policial",
-            "Série Policial", "Série Policial", "Telenovela", "Telenovela", "V+ Futebol / Debate", "V+ Futebol / Debate",
-            "V+ Futebol / Debate", "V+ Futebol / Debate", "Cinema / Série", "Cinema / Série", "V+ Fama (Repetição)", "V+ Fama (Repetição)"
-        ],
-
         Array(48).fill("No Information available")
     ];
 
@@ -346,75 +210,4 @@ function getschedule() {
 
     cachedSchedule = schedule;
     return schedule;
-}
-
-function tviget(flagger) {
-    let url = "";
-    if (flagger == 1) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI.m3u8";
-    }
-    if (flagger == 2) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Ficcao.m3u8";
-    }
-    if (flagger == 3) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Reality.m3u8";
-    }
-    if (flagger == 4) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/Vmais_TVI.m3u8";
-    }
-    if (flagger == 5) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/CNN_Portugal.m3u8";
-    }
-    
-    try {
-        xhr = new XMLHttpRequest();
-        xhr.open("GET", url, false); 
-        xhr.send(null);
-function tviget(flagger) {
-    let url = "";
-    if (flagger == 1) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI.m3u8";
-    }
-    if (flagger == 2) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Ficcao.m3u8";
-    }
-    if (flagger == 3) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Reality.m3u8";
-    }
-    if (flagger == 4) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/Vmais_TVI.m3u8";
-    }
-    if (flagger == 5) {
-        url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/CNN_Portugal.m3u8";
-    }
-    
-    try {
-        xhr = new XMLHttpRequest();
-        xhr.open("GET", url, false); 
-        xhr.send(null);
-
-        if (xhr.status === 200) {
-            match = xhr.responseText.match(/https:\/\/\S+/);
-            if (match) {
-                return match[0];
-            }
-        }
-    } catch (error) {
-        console.error("Failed to fetch GitHub file synchronously:", error);
-    }
-    
-    return null;
-}
-
-        if (xhr.status === 200) {
-            match = xhr.responseText.match(/https:\/\/\S+/);
-            if (match) {
-                return match[0];
-            }
-        }
-    } catch (error) {
-        console.error("Failed to fetch GitHub file synchronously:", error);
-    }
-    
-    return null;
 }
