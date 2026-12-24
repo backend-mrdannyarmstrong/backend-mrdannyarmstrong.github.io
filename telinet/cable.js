@@ -14,7 +14,7 @@ function getchannels() {
         "index2.html#https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1",
         "index2.html#https://media.joj.sk/embed/3Yz1gBQeKTs?autoplay=1",
         "index2.html#https://media.joj.sk/embed/DKZwKhUlV3i?autoplay=1",
-        "index3.html#https://live.cdn.joj.sk/live/andromeda/joj_sport-1080.m3u8",
+        "index3.html#https://live.cdn.joj.sk/live/andromeda/cinema-720.m3u8",
         "index3.html#https://live.cdn.joj.sk/live/andromeda/jojko-1080.m3u8",
         "index2.html#https://media.cms.markiza.sk/embed/markiza-live?autoplay=any",
         "index2.html#https://media.cms.markiza.sk/embed/doma-live?autoplay=any",
@@ -54,8 +54,8 @@ function getwebchannels() {
         "https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1",
         "https://media.joj.sk/embed/3Yz1gBQeKTs?autoplay=1",
         "https://media.joj.sk/embed/DKZwKhUlV3i?autoplay=1",
-        "https://live.cdn.joj.sk/live/andromeda/joj_sport-1080.m3u8",
-        "https://live.cdn.joj.sk/live/andromeda/jojko-1080.m3u8",
+        "index2.html#https://live.cdn.joj.sk/live/andromeda/cinema-720.m3u8",
+        "index2.html#https://live.cdn.joj.sk/live/andromeda/jojko-1080.m3u8",
         "https://media.cms.markiza.sk/embed/markiza-live?autoplay=any",
         "https://media.cms.markiza.sk/embed/doma-live?autoplay=any",
         "https://media.cms.markiza.sk/embed/dajto-live?autoplay=any",
@@ -94,7 +94,7 @@ function getchinfo() {
         ["Dvojka", "Všeobecný a vzdelávací obsah"],
         ["JOJ", "Televízne programy a filmy"],
         ["JOJ Plus", "Americké televízne relácie"],
-        ["JOJ SPORT", "Šport 24 hodín denne, 7 dní v týždni"],
+        ["JOJ Cinema", "Filmy"],
         ["JOJKO", "Kreslené filmy"],
         ["Markíza", "Rodinný obsah"],
         ["Doma", "Televízne relácie pre ženy"],
@@ -227,16 +227,16 @@ function getschedule() {
             "CSI: Kriminálka New York", "CSI: Kriminálka New York", "Akčný film", "Akčný film", "Akčný film", "Akčný film"
         ],
 
-        // Index 14: JOJ Šport
+        // Index 14: JOJ Cinema
         [
-            "Športové správy", "Hokej: Tipos Extraliga (záznam)", "Hokej: Tipos Extraliga (záznam)", "Hokej: Tipos Extraliga (záznam)", "Futbal: Niké liga (záznam)", "Futbal: Niké liga (záznam)",
-            "Futbal: Niké liga (záznam)", "Magazín NHL", "Ranný športový blok", "Ranný športový blok", "Alpské lyžovanie", "Alpské lyžovanie",
-            "Tenis: ATP Tour", "Tenis: ATP Tour", "Tenis: ATP Tour", "Tenis: ATP Tour", "Športové momenty", "Magazín Ligy majstrov",
-            "Hokejový magazín", "Basketbal: SBL", "Basketbal: SBL", "Basketbal: SBL", "Volejbal: Extraliga", "Volejbal: Extraliga",
-            "Športový magazín", "Futbal: Pohár", "Futbal: Pohár", "Futbal: Pohár", "Štúdio Šport", "Hokej: Tipos Extraliga (Naživo)",
-            "Hokej: Tipos Extraliga (Naživo)", "Hokej: Tipos Extraliga (Naživo)", "Hokej: Tipos Extraliga (Naživo)", "Hokej: Tipos Extraliga (Naživo)", "Štúdio Šport", "Športové správy",
-            "Futbal: Európska liga (Naživo)", "Futbal: Európska liga (Naživo)", "Futbal: Európska liga (Naživo)", "Futbal: Európska liga (Naživo)", "Štúdio Šport", "MMA / Bojové športy",
-            "MMA / Bojové športy", "MMA / Bojové športy", "Športové správy", "Nočný športový záznam", "Nočný športový záznam", "Nočný športový záznam"
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy",
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy",
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy",
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy",
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy",
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy",
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy",
+            "Filmy", "Filmy", "Filmy", "Filmy", "Filmy", "Filmy"
         ],
 
         // Index 15: JOJKO
