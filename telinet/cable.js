@@ -8,7 +8,7 @@ function getchannels() {
         "index2.html#https://pluto.tv/us/watch/live-tv/category/movies-us/#18450",
         "index3.html#cn&as",
         "index2.html#https://tvnow247.top/watch/comedy-central/",
-        "index3.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8",
+        "index3.html#https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
         "index2.html#https://pluto.tv/us/watch/live-tv/#31215",
         "index2.html#https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1",
         "index2.html#https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1",
@@ -48,7 +48,7 @@ function getwebchannels() {
         "https://pluto.tv/us/watch/live-tv/category/movies-us/#18450",
         "index2.html#cn&as",
         "https://tvnow247.top/watch/comedy-central/",
-        "index2.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8",
+        "index2.html#https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
         "https://pluto.tv/us/watch/live-tv/#31215",
         "https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1",
         "https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1",
@@ -88,7 +88,7 @@ function getchinfo() {
         ["00REPLAY", "Movie"],
         ["TOON", "Cartoons"],
         ["COMEDY", "TV Show"],
-        ["AWE", "Travel content"],
+        ["NHKWORLD", "Japanese content"],
         ["VEVO2k", "Music Video"],
         ["JEDNOTKA", "Všeobecný obsah"],
         ["DVOJKA", "Všeobecný a vzdelávací obsah"],
@@ -165,8 +165,16 @@ function getschedule() {
         ],
 
         [
-            "https://epg.pw/api/epg.xml?channel_id=465071"
+            "NHK NEWSLINE", "Science View", "NHK NEWSLINE", "Journeys in Japan", "NHK NEWSLINE", "Design Talks Plus",
+            "NHK NEWSLINE", "Begin Japanology", "NHK NEWSLINE", "Trails to Oishii Tokyo", "NHK NEWSLINE", "Core Kyoto",
+            "NHK NEWSLINE", "Dining with the Chef", "NHK NEWSLINE", "Cool Japan", "NHK NEWSLINE", "Cycle Around Japan",
+            "NHK NEWSLINE", "Japanology Plus", "NHK NEWSLINE", "Document 72 Hours", "NHK NEWSLINE", "BIZ STREAM",
+            "NHK NEWSLINE", "Tokyo Eye 2020", "NHK NEWSLINE", "At Home with Venetia in Kyoto", "NHK NEWSLINE", "Medical Frontiers",
+            "NHK NEWSLINE", "J-Arena", "NHK NEWSLINE", "Lunch ON!", "NHK NEWSLINE", "kabuki kool",
+            "NHK NEWSLINE", "Asia Insight", "NHK NEWSLINE", "NHK Documentary", "NHK Documentary", "Direct Talk",
+            "NHK NEWSLINE", "J-MELO", "NHK NEWSLINE", "Where We Call Home", "NHK NEWSLINE", "imagine-nation"
         ],
+
 
         [
             "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
