@@ -9,17 +9,17 @@ function getchannels() {
         "index3.html#cn&as",
         "index2.html#https://tvnow247.top/watch/comedy-central/",
         "index3.html#https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
-        "index2.html#https://pluto.tv/us/watch/live-tv/#31215",
-        "index2.html#https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1",
-        "index2.html#https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1",
-        "index3.html#https://live.cdn.joj.sk/live/andromeda/joj-1080.m3u8",
-        "index3.html#https://live.cdn.joj.sk/live/andromeda/plus-1080.m3u8",
-        "index3.html#https://live.cdn.joj.sk/live/andromeda/joj_sport2-1080.m3u8",
-        "index3.html#https://live.cdn.joj.sk/live/andromeda/jojko-1080.m3u8",
-        "index2.html#https://media.cms.markiza.sk/embed/markiza-live?autoplay=any",
-        "index2.html#https://media.cms.markiza.sk/embed/doma-live?autoplay=any",
-        "index2.html#https://media.cms.markiza.sk/embed/dajto-live?autoplay=any",
-        "index2.html#https://www.ta3.com/live",
+        "index2.html#https://backend-mrdannyarmstrong.github.io/telinet/channels/ch8.html",
+        "index2.html#https://vod.tvp.pl/live,1/tvp-1,399697",
+        "index2.html#https://vod.tvp.pl/live,1/tvp-2,399698",
+        "index2.html#https://www.tvp.info/ogladaj-na-zywo",
+        "index2.html#https://vod.tvp.pl/live,1/tvp-sport,399702", 
+        "index2.html#https://player.pl/live/tvn-hd,1908473",
+        "index2.html#https://player.pl/live/polsat,11046756",
+        "index2.html#https://tvivu.com/watch/polsat-news",
+        "index2.html#https://player.pl/live/tv-4,11046757",
+        "index2.html#https://player.pl/live/tv-puls,9353728",
+        "index3.html#https://stream.4fun.tv:8888/hls/4f.m3u8",
         "index.html"
     ];
     const now = new Date();
@@ -49,17 +49,17 @@ function getwebchannels() {
         "index2.html#cn&as",
         "https://tvnow247.top/watch/comedy-central/",
         "index2.html#https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
-        "https://pluto.tv/us/watch/live-tv/#31215",
-        "https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1",
-        "https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1",
-        "https://media.joj.sk/embed/3Yz1gBQeKTs?autoplay=1",
-        "https://media.joj.sk/embed/DKZwKhUlV3i?autoplay=1",
-        "index2.html#https://live.cdn.joj.sk/live/andromeda/joj_sport2-1080.m3u8",
-        "index2.html#https://live.cdn.joj.sk/live/andromeda/jojko-1080.m3u8",
-        "https://media.cms.markiza.sk/embed/markiza-live?autoplay=any",
-        "https://media.cms.markiza.sk/embed/doma-live?autoplay=any",
-        "https://media.cms.markiza.sk/embed/dajto-live?autoplay=any",
-        "https://www.ta3.com/live",
+        "https://backend-mrdannyarmstrong.github.io/telinet/channels/ch8.html",
+        "https://vod.tvp.pl/live,1/tvp-1,399697",
+        "https://vod.tvp.pl/live,1/tvp-2,399698",
+        "https://www.tvp.info/ogladaj-na-zywo",
+        "https://vod.tvp.pl/live,1/tvp-sport,399702", 
+        "https://player.pl/live/tvn-hd,1908473",
+        "https://player.pl/live/polsat,11046756",
+        "https://tvivu.com/watch/polsat-news",
+        "https://player.pl/live/tv-4,11046757",
+        "https://player.pl/live/tv-puls,9353728",
+        "index2.html#https://stream.4fun.tv:8888/hls/4f.m3u8",
         "index.html"
     ];
     const now = new Date();
@@ -89,17 +89,17 @@ function getchinfo() {
         ["TOON", "Cartoons"],
         ["COMEDY", "TV Show"],
         ["NHKWORLD", "Japanese content"],
-        ["VEVO2k", "Music Video"],
-        ["JEDNOTKA", "Všeobecný obsah"],
-        ["DVOJKA", "Všeobecný a vzdelávací obsah"],
-        ["JOJ", "Televízne programy a filmy"],
-        ["JOJPLUS", "Americké televízne relácie"],
-        ["JOJŠPRT2", "Šport 24 hodín denne, 7 dní v týždni"],
-        ["JOJKO", "Kreslené filmy"],
-        ["MARKIZA", "Rodinný obsah"],
-        ["DOMA", "Televízne relácie pre ženy"],
-        ["DAJTO", "Televízne relácie pre mužov"],
-        ["TA3", "Správy 24 hodín denne, 7 dní v týždni"],
+        ["MUSIC", "Music Video"],
+        ["TVP1", "Treść ogólna"],
+        ["TVP2", "Programy rozrywkowe"],
+        ["TVP Info", "Wiadomości 24/7"],
+        ["TVP Sports", "Treści sportowe"],
+        ["TVN", "Seriale i filmy"],
+        ["Polsat", "Seriale, programy rozrywkowe, i filmy"],
+        ["Polsat News", "Wiadomości 24/7"],
+        ["TV4", "Seriale i filmy"],
+        ["TV Puls", "programy rozrywkowe i filmy"],
+        ["4FUN", "Teledyski"],
         ["CHN", "No Information available"]
     ];
 
@@ -177,134 +177,134 @@ function getschedule() {
 
 
         [
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos",
-            "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos", "Music Videos"
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music",
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music",
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music",
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music",
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music",
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music",
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music",
+            "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music", "Frutiger Aero Music"
         ],
 
-        // Index 10: Jednotka (STVR 1)
+                // Index 10: TVP1
         [
-            "Nočné správy", "Tajomstvo mojej kuchyne", "Kriminálka Staré Mesto", "Kriminálka Staré Mesto", "Správy STVR", "Správy STVR",
-            "Góly - body - sekundy", "Počasie", "Ranné správy", "Ranné správy", "Ranné správy", "Ranné správy",
-            "Ranné správy", "Ranné správy", "Dámsky klub", "Dámsky klub", "Dámsky klub", "Dámsky klub",
-            "Svet v obrazoch", "Duel", "Správy o 12:00", "Správy o 12:00", "Počasie", "Dámsky klub",
-            "Dámsky klub", "Dámsky klub", "Dámsky klub", "Dámsky klub", "Správy o 16:00", "Správy o 16:00",
-            "Všade dobre, doma naj", "Duel", "Duel", "5 proti 5", "5 proti 5", "Večerníček",
-            "Správy STVR", "Správy STVR", "Góly - body - sekundy", "Počasie", "Záhady tela", "Záhady tela",
-            "Milujem Slovensko", "Milujem Slovensko", "Správy a komentáre", "Góly - body - sekundy", "Kriminálka Staré Mesto", "Kriminálka Staré Mesto"
+            "Film fabularny", "Film fabularny", "Notacje", "Zagadkowa Jedynka", "Zagadkowa Jedynka", "Klan (powt.)",
+            "Transmisja Mszy Świętej", "Agrobiznes", "Agropogoda", "Przysięga", "Wiadomości", "Pogoda",
+            "Jaka to melodia?", "Rok w ogrodzie", "Korona królów. Jagiellonowie", "Leśniczówka", "Sprawa dla reportera", "Sprawa dla reportera",
+            "Wiadomości", "Agrobiznes", "Alarm!", "Klan", "Jaka to melodia?", "Jaka to melodia?",
+            "Teleexpress", "Pogoda", "Jeden z dziesięciu", "Klan", "Leśniczówka", "Korona królów. Jagiellonowie",
+            "Alarm!", "Wiadomości", "Sport", "Pogoda", "Ojciec Mateusz", "Ojciec Mateusz",
+            "Komisarz Alex", "Komisarz Alex", "Teatr Telewizji", "Teatr Telewizji", "Film fabularny", "Film fabularny",
+            "Film fabularny", "Film fabularny", "Wiadomości (powt.)", "Sport (powt.)", "Film dokumentalny", "Film dokumentalny"
         ],
 
-        // Index 11: Dvojka (STVR 2)
+        // Index 11: TVP2
         [
-            "Nočný koncert", "Nočný koncert", "Dokumentárny klub", "Dokumentárny klub", "Správy v slovenskom posunkovom jazyku", "Hírek",
-            "Národnostný magazín", "Farmárska revue", "Ranný blok pre deti", "Ranný blok pre deti", "Trpaslíci", "Fidlibum",
-            "Generácia", "Orientácie", "Dokument", "Dokument", "Cestou necestou", "Cestou necestou",
-            "Televíkend", "Kapura", "Regionálny denník", "Regionálny denník", "Encyklopédia slovenských obcí", "Dokument",
-            "Dokument", "Príroda v obraze", "Príroda v obraze", "Veda a technika", "VAT", "Správy - Hírek",
-            "Národnostné správy", "Regina", "Regina", "Večerníček", "Kniha dňa", "Správy v posunkovom jazyku",
-            "Dokumentárny cyklus", "Dokumentárny cyklus", "Fenomén 21", "Kultúra.sk", "Večer na tému", "Večer na tému",
-            "Večer na tému", "Večer na tému", "Správy STVR", "Správy STVR", "Kinorama", "Nočný archív"
+            "Film fabularny", "Film fabularny", "M jak miłość (powt.)", "Barwy szczęścia (powt.)", "Na dobre i na złe (powt.)", "Na dobre i na złe (powt.)",
+            "Pytanie na śniadanie", "Pytanie na śniadanie", "Pytanie na śniadanie", "Pytanie na śniadanie", "Pytanie na śniadanie", "Pytanie na śniadanie",
+            "Pytanie na śniadanie", "Familiada", "Koło fortuny", "Barwy szczęścia", "M jak miłość", "M jak miłość",
+            "Na sygnale", "Na sygnale", "Panorama", "Pogoda", "Va Banque", "Koło fortuny",
+            "Familiada", "Familiada", "Panorama", "Sport Telegram", "Pogoda", "Barwy szczęścia",
+            "Barwy szczęścia", "M jak miłość", "M jak miłość", "Na dobre i na złe", "Na dobre i na złe", "Kulisy serialu",
+            "The Voice of Poland", "The Voice of Poland", "The Voice of Poland", "The Voice of Poland", "Kabaret. Super Show Dwójki", "Kabaret. Super Show Dwójki",
+            "Film fabularny", "Film fabularny", "Film fabularny", "Film fabularny", "Art Noc", "Art Noc"
         ],
 
-        // Index 12: JOJ
+        // Index 12: TVP Info
         [
-            "Krimi (repríza)", "Noviny TV JOJ (repríza)", "Súdna sieň", "Súdna sieň", "Kosti", "Kosti",
-            "Ranné noviny", "Ranné noviny", "Ranné noviny", "Ranné noviny", "Ranné noviny", "Ranné noviny",
-            "Bez servítky", "Bez servítky", "Súdna sieň", "Súdna sieň", "Nákupné maniačky", "Nákupné maniačky",
-            "Noviny o 12:00", "Noviny o 12:00", "Top Star", "Kosti", "Kosti", "Súdna sieň",
-            "Súdna sieň", "Nákupné maniačky", "Nákupné maniačky", "Noviny o 17:00", "Noviny o 17:00", "Bez servítky",
-            "Bez servítky", "Krimi", "Noviny TV JOJ", "Noviny TV JOJ", "Šport", "Najlepšie počasie",
-            "Nemocnica", "Nemocnica", "Inkognito", "Inkognito", "Večerný film", "Večerný film",
-            "Večerný film", "Večerný film", "Krimi", "Noviny TV JOJ", "Nočný seriál", "Nočný seriál"
+            "Serwis Info", "Info Raport", "Serwis Info", "Minęła 20 (powt.)", "Minęła 20 (powt.)", "Serwis Info",
+            "Wstaje dzień", "Wstaje dzień", "Info Poranek", "Info Poranek", "Info Poranek", "Info Poranek",
+            "Serwis Info", "Pogoda Info", "Serwis Info", "Gość Poranka", "Serwis Info", "Biznes Info",
+            "Serwis Info", "Info Dzień", "Info Dzień", "Serwis Info", "Pogoda Info", "Serwis Info",
+            "Info Dzień", "Serwis Info", "Teleexpress Extra", "Serwis Info", "O co chodzi?", "Serwis Info",
+            "Nie da się ukryć", "Serwis Info", "Wiadomości", "Gość Wiadomości", "Minęła 20", "Minęła 20",
+            "W tyle wizji", "W tyle wizji Extra", "Info Wieczór", "Info Wieczór", "Sportowy Wieczór", "Pogoda Info",
+            "Serwis Info", "Info Raport", "Minęła 20 (powt.)", "Minęła 20 (powt.)", "W tyle wizji (powt.)", "W tyle wizji Extra (powt.)"
         ],
 
-        // Index 13: JOJ Plus
+        // Index 13: TVP Sport
         [
-            "CSI: Kriminálka Las Vegas", "CSI: Kriminálka Las Vegas", "Profesionáli", "Profesionáli", "Mafstory", "Mafstory",
-            "Súdna sieň", "Súdna sieň", "Ako som spoznal vašu mamu", "Ako som spoznal vašu mamu", "Simpsonovci", "Simpsonovci",
-            "Teória veľkého tresku", "Teória veľkého tresku", "Kobra 11", "Kobra 11", "Walker, texaský ranger", "Walker, texaský ranger",
-            "Profesionáli", "Profesionáli", "Naši", "Naši", "Simpsonovci", "Simpsonovci",
-            "Teória veľkého tresku", "Teória veľkého tresku", "Kobra 11", "Kobra 11", "Walker, texaský ranger", "Walker, texaský ranger",
-            "Profesionáli", "Profesionáli", "Naši", "Naši", "Simpsonovci", "Simpsonovci",
-            "Večerný film", "Večerný film", "Večerný film", "Večerný film", "CSI: Kriminálka Miami", "CSI: Kriminálka Miami",
-            "CSI: Kriminálka New York", "CSI: Kriminálka New York", "Akčný film", "Akčný film", "Akčný film", "Akčný film"
+            "Sportowy wieczór (powt.)", "Piłka nożna: PKO BP Ekstraklasa (skróty)", "Boks: Gala KnockOut Boxing Night", "Boks: Gala KnockOut Boxing Night", "Boks: Gala KnockOut Boxing Night", "Magazyn Gol",
+            "Poranek z TVP Sport", "Poranek z TVP Sport", "Lekkoatletyka: Diamentowa Liga (powt.)", "Lekkoatletyka: Diamentowa Liga (powt.)", "Tenis: Turniej WTA", "Tenis: Turniej WTA",
+            "Tenis: Turniej WTA", "Tenis: Turniej WTA", "Magazyn Sportowy", "Siatkówka: PlusLiga (powt.)", "Siatkówka: PlusLiga (powt.)", "Siatkówka: PlusLiga (powt.)",
+            "Piłka nożna: 1. Liga", "Piłka nożna: 1. Liga", "Piłka nożna: 1. Liga", "Piłka nożna: 1. Liga", "Magazyn 1. Ligi", "Sport Flash",
+            "Kolarstwo: Tour de Pologne (kronika)", "Piłka ręczna: Orlen Superliga", "Piłka ręczna: Orlen Superliga", "Piłka ręczna: Orlen Superliga", "Studio Sport", "Piłka nożna: PKO BP Ekstraklasa (Na żywo)",
+            "Piłka nożna: PKO BP Ekstraklasa (Na żywo)", "Piłka nożna: PKO BP Ekstraklasa (Na żywo)", "Piłka nożna: PKO BP Ekstraklasa (Na żywo)", "Studio Sport", "Siatkówka: Liga Narodów (Na żywo)", "Siatkówka: Liga Narodów (Na żywo)",
+            "Siatkówka: Liga Narodów (Na żywo)", "Siatkówka: Liga Narodów (Na żywo)", "Sportowy wieczór", "Ring TVP Sport", "Ring TVP Sport", "Sport Flash",
+            "Piłka nożna: Liga Mistrzów (skróty)", "Piłka nożna: Liga Mistrzów (skróty)", "Sportowy wieczór (powt.)", "Retransmisja meczu", "Retransmisja meczu", "Retransmisja meczu"
         ],
 
-        // Index 14: JOJ Šport 2
+        // Index 14: TVN
         [
-            "Športové správy", "Hokej: Tipos Extraliga (záznam)", "Hokej: Tipos Extraliga (záznam)", "Hokej: Tipos Extraliga (záznam)", "Futbal: Niké liga (záznam)", "Futbal: Niké liga (záznam)",
-            "Futbal: Niké liga (záznam)", "Magazín NHL", "Ranný športový blok", "Ranný športový blok", "Alpské lyžovanie", "Alpské lyžovanie",
-            "Tenis: ATP Tour", "Tenis: ATP Tour", "Tenis: ATP Tour", "Tenis: ATP Tour", "Športové momenty", "Magazín Ligy majstrov",
-            "Hokejový magazín", "Basketbal: SBL", "Basketbal: SBL", "Basketbal: SBL", "Volejbal: Extraliga", "Volejbal: Extraliga",
-            "Športový magazín", "Futbal: Pohár", "Futbal: Pohár", "Futbal: Pohár", "Štúdio Šport", "Hokej: Tipos Extraliga (Naživo)",
-            "Hokej: Tipos Extraliga (Naživo)", "Hokej: Tipos Extraliga (Naživo)", "Hokej: Tipos Extraliga (Naživo)", "Hokej: Tipos Extraliga (Naživo)", "Štúdio Šport", "Športové správy",
-            "Futbal: Európska liga (Naživo)", "Futbal: Európska liga (Naživo)", "Futbal: Európska liga (Naživo)", "Futbal: Európska liga (Naživo)", "Štúdio Šport", "MMA / Bojové športy",
-            "MMA / Bojové športy", "MMA / Bojové športy", "Športové správy", "Nočný športový záznam", "Nočný športový záznam", "Nočný športový záznam"
+            "Kuba Wojewódzki (powt.)", "Kuba Wojewódzki (powt.)", "Uwaga! (powt.)", "Co za tydzień (powt.)", "Na Wspólnej (powt.)", "Mango - Telezakupy",
+            "Mango - Telezakupy", "Dzień Dobry TVN", "Dzień Dobry TVN", "Dzień Dobry TVN", "Dzień Dobry TVN", "Dzień Dobry TVN",
+            "Dzień Dobry TVN", "Ukryta prawda", "Ukryta prawda", "Szpital", "Szpital", "Kuchenne rewolucje (powt.)",
+            "Kuchenne rewolucje (powt.)", "19+", "Szkoła", "Szkoła", "Ukryta prawda", "Ukryta prawda",
+            "Kuchenne rewolucje", "Kuchenne rewolucje", "Fakty po południu", "Ukryta prawda", "Ukryta prawda", "Fakty",
+            "Sport", "Pogoda", "Uwaga!", "Na Wspólnej", "Milionerzy", "Kuchenne rewolucje",
+            "Kuchenne rewolucje", "Top Model", "Top Model", "Kuba Wojewódzki", "Kuba Wojewódzki", "Superwizjer",
+            "Superwizjer", "Film fabularny", "Film fabularny", "Film fabularny", "Film fabularny", "Uwaga! (powt.)"
         ],
 
-        // Index 15: JOJKO
+        // Index 15: Polsat
         [
-            "Rozprávky na dobrú noc", "Rozprávky na dobrú noc", "Macko Uško", "Včielka Maja", "Pat a Mat", "Bolek a Lolek",
-            "Labková patrola", "Labková patrola", "Prasiatko Peppa", "Prasiatko Peppa", "Požiarnik Sam", "Požiarnik Sam",
-            "Máša a medveď", "Máša a medveď", "Šmolkovia", "Šmolkovia", "Bob staviteľ", "Bob staviteľ",
-            "Labková patrola", "Labková patrola", "Prasiatko Peppa", "Prasiatko Peppa", "Krtko", "Krtko",
-            "Tom a Jerry", "Tom a Jerry", "Scooby-Doo", "Scooby-Doo", "Máša a medveď", "Máša a medveď",
-            "Šmolkovia", "Šmolkovia", "Labková patrola", "Labková patrola", "Spievankovo", "Fíha tralala",
-            "Večerná rozprávka", "Večerná rozprávka", "Prasiatko Peppa", "Prasiatko Peppa", "Požiarnik Sam", "Požiarnik Sam",
-            "Macko Uško", "Krtko", "Pat a Mat", "Rozprávky na dobrú noc", "Rozprávky na dobrú noc", "Rozprávky na dobrú noc"
+            "Film fabularny", "Film fabularny", "Przyjaciółki (powt.)", "Przyjaciółki (powt.)", "Nasz nowy dom (powt.)", "Nasz nowy dom (powt.)",
+            "Nowy dzień z Polsat News", "Nowy dzień z Polsat News", "Nowy dzień z Polsat News", "Malanowski i partnerzy", "Malanowski i partnerzy", "Trudne sprawy",
+            "Trudne sprawy", "Dlaczego ja?", "Dlaczego ja?", "Pielęgniarki", "Pielęgniarki", "Pierwsza miłość (powt.)",
+            "Pierwsza miłość (powt.)", "Trudne sprawy", "Trudne sprawy", "Dlaczego ja?", "Dlaczego ja?", "Wydarzenia 15:50",
+            "Pogoda", "Interwencja", "Na ratunek 112", "Gliniarze", "Gliniarze", "Pierwsza miłość",
+            "Pierwsza miłość", "Wydarzenia", "Sport", "Pogoda", "Nasz nowy dom", "Nasz nowy dom",
+            "Przyjaciółki", "Przyjaciółki", "Twoja twarz brzmi znajomo", "Twoja twarz brzmi znajomo", "Twoja twarz brzmi znajomo", "Twoja twarz brzmi znajomo",
+            "Film fabularny", "Film fabularny", "Film fabularny", "Film fabularny", "Interwencja (powt.)", "Tajemnice losu"
         ],
 
-        // Index 16: Markíza
+        // Index 16: Polsat News
         [
-            "Televízne noviny (repríza)", "Zámena manželiek", "Zámena manželiek", "Kobra 11", "Kobra 11", "Rodinné prípady",
-            "Teleráno", "Teleráno", "Teleráno", "Teleráno", "Teleráno", "Teleráno",
-            "Zámena manželiek", "Zámena manželiek", "Rodinné prípady", "Rodinné prípady", "Dva a pol chlapa", "Dva a pol chlapa",
-            "Televízne noviny 12", "Televízne noviny 12", "Susedia", "Susedia", "Kobra 11", "Kobra 11",
-            "Rodinné prípady", "Rodinné prípady", "Prvé Televízne noviny", "Reflex", "Mama na prenájom", "Mama na prenájom",
-            "Televízne noviny", "Televízne noviny", "Športové noviny", "Počasie", "Dunaj, k vašim službám", "Dunaj, k vašim službám",
-            "Farma", "Farma", "Večerný film", "Večerný film", "Večerný film", "Večerný film",
-            "Nočné Televízne noviny", "Zámena manželiek", "Zámena manželiek", "Kobra 11", "Kobra 11", "Nočný program"
+            "Wydarzenia (powt.)", "Gość Wydarzeń (powt.)", "Informacje", "Interwencja (powt.)", "Państwo w Państwie (powt.)", "Państwo w Państwie (powt.)",
+            "Nowy dzień z Polsat News", "Nowy dzień z Polsat News", "Nowy dzień z Polsat News", "Nowy dzień z Polsat News", "Graffiti", "Nowy dzień z Polsat News",
+            "W rytmie dnia", "W rytmie dnia", "W rytmie dnia", "W rytmie dnia", "W rytmie dnia", "W rytmie dnia",
+            "W rytmie dnia", "W rytmie dnia", "W rytmie dnia", "W rytmie dnia", "W rytmie dnia", "Wydarzenia 15:50",
+            "Pogoda", "Interwencja", "Godziny szczytu", "Godziny szczytu", "Godziny szczytu", "Wydarzenia",
+            "Gość Wydarzeń", "Wydarzenia 18:50", "Gość Wydarzeń", "Punkt widzenia", "Punkt widzenia", "Dzień na świecie",
+            "Dzień na świecie", "Debata Dnia", "Debata Dnia", "Wydarzenia Wieczorne", "Wydarzenia Wieczorne", "Sport",
+            "Pogoda", "Obraz dnia", "Obraz dnia", "Dzień na świecie (powt.)", "Debata Dnia (powt.)", "Debata Dnia (powt.)"
         ],
 
-        // Index 17: Doma
+        // Index 17: TV4
         [
-            "Romantický film", "Romantický film", "Susedia", "Susedia", "Chlapi neplačú", "Chlapi neplačú",
-            "Búrlivé víno", "Búrlivé víno", "Larina voľba", "Larina voľba", "Divoký anjel", "Divoký anjel",
-            "Krok za krokom", "Krok za krokom", "Priatelia", "Priatelia", "Zámena manželiek", "Zámena manželiek",
-            "Chlapi neplačú", "Chlapi neplačú", "Búrlivé víno", "Búrlivé víno", "Larina voľba", "Larina voľba",
-            "Divoký anjel", "Divoký anjel", "Krok za krokom", "Krok za krokom", "Priatelia", "Priatelia",
-            "Turecký romantický seriál", "Turecký romantický seriál", "Turecký romantický seriál", "Turecký romantický seriál", "Romantický večer", "Romantický večer",
-            "Romantický večer", "Romantický večer", "Varte s nami", "Smotánka", "Krok za krokom", "Krok za krokom",
-            "Priatelia", "Priatelia", "Nočný seriál", "Nočný seriál", "Nočný seriál", "Nočný seriál"
+            "Sprawiedliwi - Wydział Kryminalny (powt.)", "Sprawiedliwi - Wydział Kryminalny (powt.)", "Policjantki i Policjanci (powt.)", "Policjantki i Policjanci (powt.)", "STOP Drogówka (powt.)", "STOP Drogówka (powt.)",
+            "Kreskówki", "Kreskówki", "Włatcy móch", "Galileo (powt.)", "Galileo (powt.)", "Sekrety sąsiadów",
+            "Sekrety sąsiadów", "Detektywi w akcji", "Detektywi w akcji", "STOP Drogówka", "STOP Drogówka", "Septagon",
+            "Septagon", "Galileo", "Galileo", "Policjantki i Policjanci (powt.)", "Policjantki i Policjanci (powt.)", "Sprawiedliwi - Wydział Kryminalny (powt.)",
+            "Sprawiedliwi - Wydział Kryminalny (powt.)", "Łowcy skarbów. Kto da więcej", "Łowcy skarbów. Kto da więcej", "Galileo", "Galileo", "Policjantki i Policjanci",
+            "Policjantki i Policjanci", "Sprawiedliwi - Wydział Kryminalny", "Sprawiedliwi - Wydział Kryminalny", "Włatcy móch", "Film akcji",
+            "Film akcji", "Film akcji", "Film akcji", "Film fabularny", "Film fabularny", "Film fabularny",
+            "Film fabularny", "STOP Drogówka (powt.)", "STOP Drogówka (powt.)", "Sprawiedliwi - Wydział Kryminalny (powt.)", "Sprawiedliwi - Wydział Kryminalny (powt.)", "Tajemnice losu"
         ],
 
-        // Index 18: Dajto
+        // Index 18: TV Puls
         [
-            "Akčný film", "Akčný film", "Mentalista", "Mentalista", "Kobra 11", "Kobra 11",
-            "Dva a pol chlapa", "Dva a pol chlapa", "Teória veľkého tresku", "Teória veľkého tresku", "M*A*S*H", "M*A*S*H",
-            "Mentalista", "Mentalista", "Kobra 11", "Kobra 11", "Walker, texaský ranger", "Walker, texaský ranger",
-            "Dva a pol chlapa", "Dva a pol chlapa", "Teória veľkého tresku", "Teória veľkého tresku", "Susedia", "Susedia",
-            "Horná Dolná", "Horná Dolná", "M*A*S*H", "M*A*S*H", "Dva a pol chlapa", "Dva a pol chlapa",
-            "Teória veľkého tresku", "Teória veľkého tresku", "Susedia", "Susedia", "Večerný akčný film", "Večerný akčný film",
-            "Večerný akčný film", "Večerný akčný film", "Šport / Futbal", "Šport / Futbal", "Nočný akčný film", "Nočný akčný film",
-            "Nočný akčný film", "Nočný akčný film", "Mentalista", "Mentalista", "Kobra 11", "Kobra 11"
+            "Lombard. Życie pod zastaw (powt.)", "Lombard. Życie pod zastaw (powt.)", "Dzielnica strachu (powt.)", "Dzielnica strachu (powt.)", "Rodzinny interes (powt.)", "Rodzinny interes (powt.)",
+            "Puls Kids: Psi Patrol", "Puls Kids: Świnka Peppa", "Puls Kids: Masza i Niedźwiedź", "Puls Kids: Smerfy", "Puls Kids: Miraculous", "Puls Kids: Tom i Jerry",
+            "Zaklinacz psów", "Zaklinacz psów", "Rodzinny interes", "Rodzinny interes", "Lombard. Życie pod zastaw (powt.)", "Lombard. Życie pod zastaw (powt.)",
+            "Lombard. Życie pod zastaw (powt.)", "Lombard. Życie pod zastaw (powt.)", "Dzielnica strachu (powt.)", "Dzielnica strachu (powt.)", "Kurierzy", "Kurierzy",
+            "Rodzinny interes", "Rodzinny interes", "Lombard. Życie pod zastaw (powt.)", "Lombard. Życie pod zastaw (powt.)", "Lombard. Życie pod zastaw", "Lombard. Życie pod zastaw",
+            "Lombard. Życie pod zastaw", "Lombard. Życie pod zastaw", "Dzielnica strachu", "Dzielnica strachu", "Film sensacyjny", "Film sensacyjny",
+            "Film sensacyjny", "Film sensacyjny", "Komedia", "Komedia", "Komedia", "Komedia",
+            "Thriller", "Thriller", "Thriller", "Thriller", "Lombard. Życie pod zastaw (powt.)", "Lombard. Życie pod zastaw (powt.)"
         ],
 
-        // Index 19: Ta3
+        // Index 19: 4FUN.TV
         [
-            "Nočné správy", "Téma dňa (repríza)", "Žurnál (repríza)", "Žurnál (repríza)", "Svet dnes", "Ekonomika",
-            "Ranné správy", "Ranné správy", "Ranné správy", "Ranné správy", "Štúdio ta3", "Štúdio ta3",
-            "Správy", "Štúdio ta3", "Správy", "Tlačová beseda", "Správy o 12:00", "Správy o 12:00",
-            "Štúdio ta3", "Správy", "Ekonomika", "Svet dnes", "Správy", "Štúdio ta3",
-            "Správy", "Regióny", "Správy o 16:00", "Štúdio ta3", "Správy", "Téma dňa",
-            "Téma dňa", "Hlavné správy", "Hlavné správy", "Šport", "Počasie", "Téma dňa",
-            "Téma dňa", "Žurnál", "Žurnál", "Svet dnes", "Ekonomika", "Nočné správy",
-            "Téma dňa (repríza)", "Téma dňa (repríza)", "Žurnál (repríza)", "Žurnál (repríza)", "Svet dnes", "Ekonomika"
+            "4FUN Night", "4FUN Night", "4FUN Night", "4FUN Night", "4FUN Night", "4FUN Night",
+            "4FUN Morning", "4FUN Morning", "4FUN Morning", "4FUN Morning", "Poranna rozgrzewka", "Poranna rozgrzewka",
+            "Top 20", "Top 20", "4FUN Hits", "4FUN Hits", "Najwięcej muzyki na godzinę", "Najwięcej muzyki na godzinę",
+            "4FUN Hits", "4FUN Hits", "Chce się żyć", "Chce się żyć", "Top 20", "Top 20",
+            "4FUN Hits", "4FUN Hits", "Najwięcej muzyki na godzinę", "Najwięcej muzyki na godzinę", "Ulubiona 20", "Ulubiona 20",
+            "4FUN Hits", "4FUN Hits", "Wieczorna rozgrzewka", "Wieczorna rozgrzewka", "4FUN Party", "4FUN Party",
+            "4FUN Party", "4FUN Party", "Imprezowy piątek", "Imprezowy piątek", "4FUN Dance", "4FUN Dance",
+            "4FUN Night", "4FUN Night", "4FUN Night", "4FUN Night", "4FUN Night", "4FUN Night"
         ],
 
         Array(48).fill("No Information available")
